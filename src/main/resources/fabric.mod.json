@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "oretrees",
+  "version": "${version}",
+
+  "name": "Ore Trees",
+  "description": "Did you eve wish for an overpowered way of getting infinite diamonds? Me neither but here we are.",
+  "authors": [
+    "Bread (with a lot of help)"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": ""
+  },
+
+	"icon": "icon.png",
+  "license": "CC0-1.0",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+			"cursedbread.oretrees.OreTreesMain"
+    ],
+		"beforeGameStart": [
+			"cursedbread.oretrees.OreTreesMain"
+		],
+		"afterGameStart": [
+			"cursedbread.oretrees.OreTreesMain"
+		],
+		"recipesReady": [
+          "cursedbread.oretrees.OreTreesCrafts"
+		],
+		"initModels": [
+			"cursedbread.oretrees.OreTreesModels"
+		],
+		"client": [
+			"cursedbread.oretrees.OreTreesMain"
+		]
+	},
+  "mixins": [
+      "oretrees.mixins.json"
+  ],
+
+  "depends": {
+		"minecraft": "*",
+    "fabricloader": ">=0.15.5"
+  },
+  "suggests": {
+  }
+}
